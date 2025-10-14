@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CreaturesAzino — უფასო დემო სლოტები</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#080808;
+      --panel:#0f0f0f;
+      --gold1:#d4af37;
+      --gold2:#b88f2f;
+      --muted:#bdbdbd;
+      --accent:linear-gradient(90deg,var(--gold1),var(--gold2));
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:#fff;font-family:'Noto Sans Georgian',system-ui,Arial,Helvetica,sans-serif}
+    a{color:var(--gold1);text-decoration:none}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 28px;border-bottom:1px solid rgba(255,255,255,0.03)}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:8px;background:radial-gradient(circle at 30% 30%,#fff2 0%,transparent 30%),var(--gold1);display:flex;align-items:center;justify-content:center;color:#081; font-weight:700;box-shadow:0 6px 22px rgba(0,0,0,.6);}
+    .brand h1{font-size:20px;margin:0;letter-spacing:0.6px}
+    nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+    nav li{font-weight:600;color:var(--muted)}
+    .hero{padding:36px 28px;display:flex;gap:24px;align-items:center}
+    .hero .intro{flex:1}
+    .badge{display:inline-block;padding:6px 12px;border-radius:20px;background:rgba(212,175,55,0.08);color:var(--gold1);font-weight:700;margin-bottom:12px}
+    .intro h2{margin:6px 0 12px;font-size:28px}
+    .intro p{color:var(--muted);margin:0 0 16px;line-height:1.5}
+    .cta{display:inline-block;padding:12px 18px;background:var(--gold1);color:#080;border-radius:10px;font-weight:700}
+    .panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,0.03);padding:18px;border-radius:12px}
+    .slots-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;padding:18px}
+    .slot-card{background:var(--panel);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;height:420px}
+    .slot-meta{padding:12px 14px;border-bottom:1px solid rgba(255,255,255,0.03);display:flex;justify-content:space-between;align-items:center}
+    .slot-meta h3{margin:0;font-size:16px}
+    .slot-frame{flex:1;background:#000}
+    .slot-frame iframe{width:100%;height:100%;border:0}
+    footer{padding:20px 28px;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,0.03)}
+    .note{font-size:13px;color:var(--muted);margin-top:8px}
+    /* responsive tweaks */
+    @media (max-width:720px){.hero{flex-direction:column;align-items:flex-start}.brand h1{font-size:18px}.intro h2{font-size:22px}.slot-card{height:360px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">C</div>
+      <div>
+        <h1>CreaturesAzino</h1>
+        <div style="font-size:12px;color:var(--muted);margin-top:2px">უფასო დემო სლოტები • ქართული</div>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li>მთავარი</li>
+        <li>სლოტები</li>
+        <li>ჩვენს შესახებ</li>
+        <li>კონტაქტი</li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="intro">
+        <div class="badge">DEMO</div>
+        <h2>დაასწრეთ ფანტაზიას — ითამაშე უფასოდ</h2>
+        <p>CreaturesAzino გთავაზობთ პოპულარულ სლოტების დემო ვერსიებს — არც რეგისტრაცია და არც დეპოზიტი არ სჭირდება. უბრალოდ დააჭირე "მსა" და დაიწყე თამაში.</p>
+        <div style="margin-top:14px">
+          <a class="cta" href="#slots">თამაშების ნახვა</a>
+        </div>
+      </div>
+      <div style="width:360px">
+        <div class="panel">
+          <strong>ყველაფერი გასართობია</strong>
+          <div class="note">ეს საიტი მხოლოდ დემო მიზნებისთვისაა — არ მიიღება რეალური თანხები.</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="slots" style="padding:0 28px 34px">
+      <div style="margin-bottom:12px;color:var(--muted);font-weight:700">პოპულარული დემო სლოტები</div>
+      <div class="slots-grid">
+
+        <!-- Slot 1: Wolf Gold (პრიმიტივური მაგალითი) -->
+        <article class="slot-card">
+          <div class="slot-meta">
+            <h3>Wolf Gold</h3>
+            <div style="color:var(--gold1);font-weight:700">DEMO</div>
+          </div>
+          <div class="slot-frame">
+            <!-- მაგალითის iframe: შეცვალე რეალურ დემო URL-ით თუ გაქვს. -->
+            <iframe src="https://demo-pragmatic.example.com/wolfgold" title="Wolf Gold demo"></iframe>
+          </div>
+        </article>
+
+        <!-- Slot 2: Gates of Olympus -->
+        <article class="slot-card">
+          <div class="slot-meta">
+            <h3>Gates of Olympus</h3>
+            <div style="color:var(--gold1);font-weight:700">DEMO</div>
+          </div>
+          <div class="slot-frame">
+            <iframe src="https://demo-pragmatic.example.com/gatesofolympus" title="Gates of Olympus demo"></iframe>
+          </div>
+        </article>
+
+        <!-- Slot 3: Sweet Bonanza -->
+        <article class="slot-card">
+          <div class="slot-meta">
+            <h3>Sweet Bonanza</h3>
+            <div style="color:var(--gold1);font-weight:700">DEMO</div>
+          </div>
+          <div class="slot-frame">
+            <iframe src="https://demo-pragmatic.example.com/sweetbonanza" title="Sweet Bonanza demo"></iframe>
+          </div>
+        </article>
+
+        <!-- Slot 4: Fruit Party -->
+        <article class="slot-card">
+          <div class="slot-meta">
+            <h3>Fruit Party</h3>
+            <div style="color:var(--gold1);font-weight:700">DEMO</div>
+          </div>
+          <div class="slot-frame">
+            <iframe src="https://demo-pragmatic.example.com/fruitparty" title="Fruit Party demo"></iframe>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © CreaturesAzino — ყველა თამაში არის დემო და გამოყენებული მხოლოდ გასართობად. <br>
+    ტექნიკური შენიშვნა: ზოგი პროვაიდერის ოფიციალურ დემო პლეერს შესაძლოა არ ჰქონდეს iframe embed უფლებები. თუ iframe არ მუშაობს, საჭიროა ან: 1) გამოიყენოთ პროვაიდერის სპეციალური embed URL, 2) ან უკუკავშირი მათი demo/embed API-სთან.
+  </footer>
+</body>
+</html>
